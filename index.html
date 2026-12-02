@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>vCard - Personal Portfolio</title>
+
+  <!-- favicon -->
+  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+
+  <!-- custom css link -->
+  <link rel="stylesheet" href="./assets/style.css">
+
+  <!-- google font link -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- #MAIN -->
+  <main>
+
+    <!-- #SIDEBAR -->
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+        <figure class="avatar-box">
+          <img class="ava_img" src="assets/images/y-avatar.png" alt="Nash Abando" width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Nash Abando">Nash Abando</h1>
+          <p class="title">Grade 10</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+      </div>
+
+      <div class="sidebar-info_more">
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+              <a href="mailto:nashabando0417@gmail.com" class="contact-link">nashabando0417@gmail.com</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+              <a href="tel:+63985607009" class="contact-link">+63985607009</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="calendar-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Birthday</p>
+              <time datetime="2009-09-04">September 4</time>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+              <address>Isabela City, Basilan, Philippines</address>
+            </div>
+          </li>
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+          <li class="social-item">
+            <a href="#" class="social-link">
+              <ion-icon class="socials-icons" name="logo-facebook"></ion-icon>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- #main-content -->
+    <div class="main-content">
+
+      <!-- #NAVBAR -->
+      <nav class="navbar">
+        <ul class="navbar-list">
+          <li class="navbar-item">
+            <button class="navbar-link active" data-nav-link>About</button>
+          </li>
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Resume</button>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- #ABOUT -->
+      <article class="about active" data-page="about">
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            Nash is a Grade 10 student from Isabela City, Basilan. He is a Christian who values faith, family, and the opportunities that come into his life. He believes that every opportunity has a purpose and trusts in God's plans for his future. Growing up with his mother and grandmother, he recognizes the importance of family, love, guidance, and support. Their presence serves as one of his motivations to work hard, pursue his dreams, and build a better future.
+          </p>
+          <p>
+            He completed his elementary education at Busay Elementary School, where he successfully graduated. During his elementary years, he participated in the Boy Scout Jamboree and received a Journalism Award. These experiences helped him develop confidence, discipline, teamwork, and responsibility. He is currently pursuing his Junior High School education and continues to participate actively in school activities.
+          </p>
+          <p>
+            <strong>Talent, skill, strength:</strong> He has a strong interest in solving Rubik's Cubes, logical thinking, academics, and discovering new things. His curiosity drives him to explore new ideas, solve problems, and expand his knowledge. He is also an active, determined, and hardworking student who is willing to take risks, face challenges, and learn from different experiences.
+          </p>
+          <p>
+            <strong>Ambition in life:</strong> His greatest ambition is to become a Professional Engineer and build a successful career. He dreams of supporting his family, achieving his personal goals, and providing them with a stable and comfortable life. Through education, perseverance, and determination, he hopes to create a brighter future and turn his dreams into reality.
+          </p>
+        </section>
+
+        <!-- service -->
+        <section class="service">
+          <h3 class="h3 service-title">What I'm doing</h3>
+
+          <ul class="service-list">
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="assets/images/IMG_cc6e3bee-2fae-42d4-a238-f74f3fa6741d.jpg" alt="design icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Rubik's Cube</h4>
+                <p class="service-item-text">
+                  He's incredibly good at solving Rubik's Cubes. Every piece he solves, every algorithm has its own unique pattern. He solves every single day and scrambles it again.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="assets/images/IMG_461394ae-d3dd-4ab8-8992-8eb40a14ee65.jpg" alt="Web development icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Chess</h4>
+                <p class="service-item-text">
+                  Whenever he gets bored, he plays chess with his friends. Chess requires precise thinking, analyzing, and most of the time, strategies. He is good at these three. If you try to play chess, it has cool and awesome critical thinking.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="assets/images/IMG_b537fe33-86fa-4f22-85d4-24fb48c43678.jpg" alt="mobile app icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Journalism</h4>
+                <p class="service-item-text">
+                  Nash Abando has a passion for journalism, where his curiosity, knowledge, and creativity come together to tell meaningful stories. Through journalism, he develops his writing, communication, research, and critical-thinking skills while learning to discover facts and share information. Every part of journalism, from gathering news and conducting interviews to writing and reporting, makes the experience exciting, fun, and incredible. It helps him become more confident, responsible, and aware of the world around him. For Nash, journalism is not just a talent but also a journey of learning, discovering, and inspiring others.
+                </p>
+              </div>
+            </li>
+
+          </ul>
+        </section>
+      </article>
+
+      <!-- #RESUME -->
+      <article class="resume" data-page="resume">
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Busay Elementary School</h4>
+              <span>2016 — 2022</span>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Begang National High School</h4>
+              <span>2022 — Present</span>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Currently Grade 10</h4>
+              <span>2026 — 2027</span>
+            </li>
+          </ol>
+        </section>
+
+        <section class="skill">
+          <h3 class="h3 skills-title">My skills</h3>
+
+          <ul class="skills-list content-card">
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Rubik's</h5>
+                <data value="55">55%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 55%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Chess</h5>
+                <data value="20">20%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 20%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Others</h5>
+                <data value="5">5%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 5%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Journalism</h5>
+                <data value="20">20%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 20%;"></div>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- custom js link -->
+  <script src="./assets/script.js"></script>
+
+  <!-- ionicon link -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+</html>
